@@ -4,4 +4,4 @@
 
 3. `cd build`
 
-4. To deploy `surge` and then answer configuration questions
+4. To deploy `surge` and follow the prompts
